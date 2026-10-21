@@ -1,0 +1,23 @@
+# STM32CubeIDE workspace state and generated build output
+**/.metadata/
+**/Debug/
+**/Release/
+**/build/
+**/.settings/language.settings.xml
+
+# Compiler and linker artifacts
+*.o
+*.d
+*.su
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+
+# Local editor and operating system files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+~$*
